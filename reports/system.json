@@ -1,0 +1,77 @@
+{
+  "rules": {
+    "rules_applied": {
+      "user_content": 45,
+      "official_domain": 20,
+      "hidden_destination": 2
+    },
+    "model": {
+      "legitimate": {
+        "safe": 1006,
+        "suspicious": 119,
+        "malicious": 18
+      },
+      "phishing": {
+        "malicious": 903,
+        "suspicious": 153,
+        "safe": 50
+      },
+      "legitimate_called_malicious": 0.015748031496062992,
+      "legitimate_flagged_at_all": 0.11986001749781278,
+      "phishing_called_safe": 0.045207956600361664
+    },
+    "system": {
+      "legitimate": {
+        "safe": 1020,
+        "suspicious": 114,
+        "malicious": 9
+      },
+      "phishing": {
+        "malicious": 901,
+        "suspicious": 155,
+        "safe": 50
+      },
+      "legitimate_called_malicious": 0.007874015748031496,
+      "legitimate_flagged_at_all": 0.10761154855643044,
+      "phishing_called_safe": 0.045207956600361664
+    }
+  },
+  "sample": 300,
+  "robustness": [
+    {
+      "condition": "clean",
+      "decoded": 1.0,
+      "same_verdict": 1.0
+    },
+    {
+      "condition": "rotated 20\u00b0",
+      "decoded": 1.0,
+      "same_verdict": 1.0
+    },
+    {
+      "condition": "tilted",
+      "decoded": 0.99,
+      "same_verdict": 1.0
+    },
+    {
+      "condition": "blurred",
+      "decoded": 0.9966666666666667,
+      "same_verdict": 0.9832775919732442
+    },
+    {
+      "condition": "noisy",
+      "decoded": 0.9933333333333333,
+      "same_verdict": 1.0
+    },
+    {
+      "condition": "dim, low contrast",
+      "decoded": 1.0,
+      "same_verdict": 1.0
+    },
+    {
+      "condition": "JPEG quality 15",
+      "decoded": 1.0,
+      "same_verdict": 1.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#257de0"
+baseRadius = "8px"
+
+[server]
+maxUploadSize = 15
+
+[browser]
+gatherUsageStats = false

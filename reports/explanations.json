@@ -1,0 +1,290 @@
+{
+  "samples": 1027,
+  "additivity_max_gap": 0.00031757354736328125,
+  "steps": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    12
+  ],
+  "shap_order": [
+    0.9569383263587952,
+    0.30156388878822327,
+    0.15292826294898987,
+    0.08642105013132095,
+    0.045833539217710495,
+    0.028281455859541893,
+    0.02200571447610855
+  ],
+  "random_order": [
+    0.9569383263587952,
+    0.9370778203010559,
+    0.9190301895141602,
+    0.8993481397628784,
+    0.8643675446510315,
+    0.8089208602905273,
+    0.7323911190032959
+  ],
+  "importance": [
+    {
+      "feature": "text_pattern_score",
+      "label": "Text patterns",
+      "family": "Text patterns",
+      "importance": 2.8717379570007324
+    },
+    {
+      "feature": "path_entropy",
+      "label": "Randomness of path",
+      "family": "URL structure",
+      "importance": 0.5065202116966248
+    },
+    {
+      "feature": "url_length",
+      "label": "Link length",
+      "family": "URL structure",
+      "importance": 0.3252764642238617
+    },
+    {
+      "feature": "host_length",
+      "label": "Site name length",
+      "family": "URL structure",
+      "importance": 0.30770450830459595
+    },
+    {
+      "feature": "path_depth",
+      "label": "Folder depth",
+      "family": "URL structure",
+      "importance": 0.3022298812866211
+    },
+    {
+      "feature": "subdomain_count",
+      "label": "Subdomains",
+      "family": "URL structure",
+      "importance": 0.27365151047706604
+    },
+    {
+      "feature": "path_hyphens",
+      "label": "Hyphens in path",
+      "family": "URL structure",
+      "importance": 0.24269253015518188
+    },
+    {
+      "feature": "special_chars",
+      "label": "Special characters",
+      "family": "URL structure",
+      "importance": 0.21906913816928864
+    },
+    {
+      "feature": "longest_path_word",
+      "label": "Longest word in path",
+      "family": "URL structure",
+      "importance": 0.2140415459871292
+    },
+    {
+      "feature": "path_length",
+      "label": "Path length",
+      "family": "URL structure",
+      "importance": 0.15639294683933258
+    },
+    {
+      "feature": "host_digits",
+      "label": "Digits in site name",
+      "family": "URL structure",
+      "importance": 0.14523808658123016
+    },
+    {
+      "feature": "sensitive_words",
+      "label": "Sensitive words",
+      "family": "URL structure",
+      "importance": 0.14336486160755157
+    },
+    {
+      "feature": "digit_ratio",
+      "label": "Share of digits",
+      "family": "URL structure",
+      "importance": 0.13440676033496857
+    },
+    {
+      "feature": "qr_dark_ratio",
+      "label": "QR dark modules",
+      "family": "QR image",
+      "importance": 0.11402224749326706
+    },
+    {
+      "feature": "host_hyphens",
+      "label": "Hyphens in site name",
+      "family": "URL structure",
+      "importance": 0.10975534468889236
+    },
+    {
+      "feature": "qr_density_spread",
+      "label": "QR density balance",
+      "family": "QR image",
+      "importance": 0.10244259238243103
+    },
+    {
+      "feature": "domain_vowel_ratio",
+      "label": "Vowels in domain name",
+      "family": "URL structure",
+      "importance": 0.09595347195863724
+    },
+    {
+      "feature": "qr_pattern_entropy",
+      "label": "QR pattern variety",
+      "family": "QR image",
+      "importance": 0.09290989488363266
+    },
+    {
+      "feature": "host_entropy",
+      "label": "Randomness of site name",
+      "family": "URL structure",
+      "importance": 0.09022174775600433
+    },
+    {
+      "feature": "uses_https",
+      "label": "HTTPS",
+      "family": "URL structure",
+      "importance": 0.08653485029935837
+    },
+    {
+      "feature": "domain_name_length",
+      "label": "Domain name length",
+      "family": "URL structure",
+      "importance": 0.07804255187511444
+    },
+    {
+      "feature": "qr_run_cols",
+      "label": "QR column texture",
+      "family": "QR image",
+      "importance": 0.07529176026582718
+    },
+    {
+      "feature": "qr_solid_blocks",
+      "label": "QR solid blocks",
+      "family": "QR image",
+      "importance": 0.06846798956394196
+    },
+    {
+      "feature": "longest_host_word",
+      "label": "Longest word in site name",
+      "family": "URL structure",
+      "importance": 0.06735537201166153
+    },
+    {
+      "feature": "qr_run_rows",
+      "label": "QR row texture",
+      "family": "QR image",
+      "importance": 0.05606581270694733
+    },
+    {
+      "feature": "qr_version",
+      "label": "QR size",
+      "family": "QR image",
+      "importance": 0.03856236860156059
+    },
+    {
+      "feature": "query_length",
+      "label": "Parameter text length",
+      "family": "URL structure",
+      "importance": 0.03171022981405258
+    },
+    {
+      "feature": "param_count",
+      "label": "Parameters",
+      "family": "URL structure",
+      "importance": 0.026975715532898903
+    },
+    {
+      "feature": "domain_in_path",
+      "label": "Another domain in path",
+      "family": "URL structure",
+      "importance": 0.02366740256547928
+    },
+    {
+      "feature": "free_hosting",
+      "label": "Free hosting",
+      "family": "URL structure",
+      "importance": 0.02069452591240406
+    },
+    {
+      "feature": "brand_misuse",
+      "label": "Brand name misuse",
+      "family": "URL structure",
+      "importance": 0.018641576170921326
+    },
+    {
+      "feature": "server_script",
+      "label": "Script page",
+      "family": "URL structure",
+      "importance": 0.00977319572120905
+    },
+    {
+      "feature": "suspicious_tld",
+      "label": "Often-abused ending",
+      "family": "URL structure",
+      "importance": 0.009259550832211971
+    },
+    {
+      "feature": "shortener",
+      "label": "Link shortener",
+      "family": "URL structure",
+      "importance": 0.004996419884264469
+    },
+    {
+      "feature": "ip_as_host",
+      "label": "Number instead of a name",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "custom_port",
+      "label": "Unusual port",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "at_symbol",
+      "label": "@ symbol in address",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "punycode",
+      "label": "Foreign look-alike letters",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "double_slash_path",
+      "label": "Double slash in path",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "tld_in_subdomain",
+      "label": "Fake ending in subdomain",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "brand_lookalike",
+      "label": "Brand look-alike",
+      "family": "URL structure",
+      "importance": 0.0
+    },
+    {
+      "feature": "risky_file",
+      "label": "Risky download",
+      "family": "URL structure",
+      "importance": 0.0
+    }
+  ],
+  "family_share": {
+    "QR image": 0.07754645765193229,
+    "Text patterns": 0.4065503542580454,
+    "URL structure": 0.5159031880900223
+  }
+}

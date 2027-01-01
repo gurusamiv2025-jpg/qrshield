@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Wikipedia article",
+    "file": "wikipedia.png",
+    "content": "https://en.wikipedia.org/wiki/QR_code"
+  },
+  {
+    "title": "Railway ticket site",
+    "file": "railway.png",
+    "content": "https://www.irctc.co.in/nget/train-search"
+  },
+  {
+    "title": "Fake PayPal login",
+    "file": "fake_paypal.png",
+    "content": "http://paypal.com.account-verify.secure-login.example/webscr.php?cmd=login"
+  },
+  {
+    "title": "Fake bank KYC update",
+    "file": "fake_kyc.png",
+    "content": "http://192.0.2.10/sbi/kyc-update.php"
+  },
+  {
+    "title": "Look-alike brand name",
+    "file": "lookalike.png",
+    "content": "https://secure-paypa1.example/login"
+  },
+  {
+    "title": "Shortened link",
+    "file": "shortened.png",
+    "content": "https://bit.ly/example"
+  },
+  {
+    "title": "Official login page",
+    "file": "official_login.png",
+    "content": "https://accounts.google.com/signin"
+  },
+  {
+    "title": "UPI refund scam",
+    "file": "upi_scam.png",
+    "content": "upi://pay?pa=refund.desk@examplebank&pn=Refund%20Desk&am=4999&cu=INR&tn=Claim%20refund%20immediately"
+  },
+  {
+    "title": "Open Wi-Fi network",
+    "file": "wifi_open.png",
+    "content": "WIFI:T:nopass;S:Free_Airport_WiFi;;"
+  },
+  {
+    "title": "Protected Wi-Fi network",
+    "file": "wifi_wpa.png",
+    "content": "WIFI:T:WPA;S:CafeGuest;P:coffee-and-cake;;"
+  },
+  {
+    "title": "SMS with a link",
+    "file": "sms_link.png",
+    "content": "SMSTO:+10000000000:Parcel held. Verify now http://dhl-parcel.verify-address.example/login.php"
+  }
+]
