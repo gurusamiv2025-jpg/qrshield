@@ -5,7 +5,15 @@ It is a web app that runs on your own computer.
 
 ## Run it
 
-Needs Python 3.12 or newer. In this folder:
+Needs Python 3.12 or newer. Run these one at a time:
+
+```powershell
+git clone https://github.com/gurusamiv2025-jpg/qrshield.git
+```
+
+```powershell
+cd qrshield
+```
 
 ```powershell
 python -m pip install -r requirements.txt
